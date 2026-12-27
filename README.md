@@ -12,7 +12,7 @@ I've worked with cross-functional teams to build digital healthcare services and
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🎀 BlushME — Beauty Product Discovery
 
@@ -57,7 +57,7 @@ A scheduling tool that helps organizers find suitable meeting times based on ava
 
 ---
 
-## 🎯 What I Work On
+## What I Work On
 
 - **Product Discovery** — Identifying user needs, defining problems, and prioritizing opportunities.
 - **0→1 Product Development** — Defining MVP scope and taking products from concept to launch.
@@ -69,7 +69,7 @@ A scheduling tool that helps organizers find suitable meeting times based on ava
 
 ---
 
-## 🛠️ Tools & Skills
+## Tools & Skills
 
 **Product Management**  
 `Product Discovery` `User Research` `Product Strategy` `Prioritization` `MVP Scoping` `Product Policy` `Product Requirements`
@@ -91,7 +91,7 @@ A scheduling tool that helps organizers find suitable meeting times based on ava
 
 ---
 
-## 🌱 Currently Exploring
+## Currently Exploring
 
 - AI-native products and AI-assisted product development
 - Personalization, recommendation systems, and product discovery
@@ -101,14 +101,14 @@ A scheduling tool that helps organizers find suitable meeting times based on ava
 
 ---
 
-## 🎓 Education
+## Education
 
 **University of California, San Diego**  
 B.S. in Cognitive Science | 2026
 
 ---
 
-## 📫 Let's Connect
+## Let's Connect
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/younacho98/)
 - 💻 [GitHub](https://github.com/youna-cho)
